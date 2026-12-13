@@ -1,38 +1,108 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-:root{
+:root {
     --color-bg: #0B101B;
     --color-surface: #151E30;
     --color-accent: #7CF49A;
     --color-on-accent: #0B101B;
     --color-text: #F8FAFC;
-    --color-muted: #94A3B8;    
+    --color-muted: #94A3B8;
 }
 
 .inter-regular {
-  font-family: "Inter", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: 400;
-  font-style: normal;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
 }
 
 .inter-bold {
-  font-family: "Inter", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: 800;
-  font-style: normal;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
 }
 
-body{
+body {
     background-color: var(--color-bg);
 }
-h1{
+
+h1 {
     color: var(--color-text);
 }
-p{
+
+h2 {
+    color: var(--color-text);
+}
+
+p {
     color: var(--color-muted);
+}
+
+/*navar Seccion Header & Hero*/
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 60px;
+    color: var(--color-surface);
+
+    div {
+        display: flex;
+    }
+
+    svg {
+        display: none;
+        width: 40px;
+        height: 40px;
+    }
+
+    img {
+        width: 40px;
+        height: 40px;
+
+        border-color: #F8FAFC;
+        border: solid 1px;
+    }
+
+    ul {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+        list-style: none;
+        font-size: larger;
+        color: var(--color-text);
+    }
+}
+
+/*navbar responsive*/
+@media screen and (max-width: 480px) {
+
+    nav {
+        display: block;
+        align-items: center;
+        justify-content: space-between;
+
+        div{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        svg {
+            display: inline;
+        }
+       
+        ul{
+           display: block;      
+           li{
+            padding: 10px;
+            border-bottom: solid 1px var(--color-text);
+           }    
+        }
+    }
 }
