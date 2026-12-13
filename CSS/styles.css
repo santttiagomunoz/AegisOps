@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --color-bg: #0B101B;
+    --color-surface: #151E30;
+    --color-accent: #7CF49A;
+    --color-on-accent: #0B101B;
+    --color-text: #F8FAFC;
+    --color-muted: #94A3B8;    
+}
+
+.inter-regular {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.inter-bold {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+}
+
+body{
+    background-color: var(--color-bg);
+}
+h1{
+    color: var(--color-text);
+}
+p{
+    color: var(--color-muted);
+}
